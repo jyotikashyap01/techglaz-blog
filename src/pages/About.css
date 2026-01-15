@@ -1,0 +1,169 @@
+/* About.css */
+
+/* Variables for easy customization */
+:root {
+    --primary-blue: #2563eb;
+    --text-dark: #1e293b;
+    --text-light: #64748b;
+    --bg-light: #f8fafc;
+    --white: #ffffff;
+    --border-color: #e2e8f0;
+    --transition: all 0.3s ease;
+}
+
+/* Container spacing */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Main Card Styling */
+.card {
+    background: var(--white);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-color);
+}
+
+/* Header & Title */
+.about-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-header h1 {
+    font-size: 2.8rem;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    color: var(--primary-blue);
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Sections Styling */
+section {
+    margin-bottom: 35px;
+}
+
+h3 {
+    font-size: 1.6rem;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Heading ke niche ek choti line professional touch ke liye */
+h3::after {
+    content: "";
+    display: block;
+    width: 50%;
+    height: 4px;
+    background: var(--primary-blue);
+    margin-top: 5px;
+    border-radius: 2px;
+}
+
+p {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+/* Professional Skills Table */
+.technical-toolkit {
+    margin-top: 40px;
+}
+
+.skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: var(--bg-light);
+    border-radius: 12px;
+    overflow: hidden;
+    /* For rounded corners */
+}
+
+.skills-table th,
+.skills-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.skills-table th {
+    background-color: #f1f5f9;
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.skills-table tr:last-child td {
+    border-bottom: none;
+}
+
+.skills-table tr:hover {
+    background-color: #edf2f7;
+    transition: var(--transition);
+}
+
+/* List Styling */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px 0;
+    color: var(--text-light);
+    position: relative;
+    padding-left: 25px;
+}
+
+/* Bullet point ki jagah icon jaisa feel */
+ul li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--primary-blue);
+    font-weight: bold;
+}
+
+/* Footer Section */
+.about-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid var(--border-color);
+}
+
+.about-footer p {
+    font-weight: 600;
+    color: var(--text-dark);
+    font-style: italic;
+}
+
+/* Responsive Design for Tablets and Mobile */
+@media (max-width: 768px) {
+    .card {
+        padding: 30px 20px;
+    }
+
+    .about-header h1 {
+        font-size: 2rem;
+    }
+
+    .skills-table {
+        display: block;
+        overflow-x: auto;
+        /* Table scroll on mobile */
+    }
+}

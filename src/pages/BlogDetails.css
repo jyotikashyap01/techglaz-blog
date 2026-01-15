@@ -1,0 +1,14 @@
+.blog-details {
+    padding: 40px 15%;
+}
+
+.blog-details h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.blog-details p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #444;
+}
